@@ -1,7 +1,7 @@
 # Home
 ## Table des matières
 - [Cahier des charges](https://github.com/Psemata/dwar/wiki/1.-Cahier-des-charges)
-- [Spécifications du projet](Spécifications)
+- [Spécifications du projet](https://github.com/Psemata/dwar/wiki/2.-Sp%C3%A9cifications)
 - [Description du workflow](Workflow)
 - [Points chauds](Points chauds)
 
