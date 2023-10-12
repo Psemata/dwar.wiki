@@ -15,6 +15,6 @@ Il faudra la composer stratégiquement afin de prouver la valeur de vos nains !
 
 ## Crédits
 Membres du groupe :
-- Diogo Lopes da Sivla
-- Valentino Izzo
-- Bruno Costa
+- [Diogo Lopes da Sivla](@Ultrasic)
+- [Valentino Izzo](@Tino2350)
+- [Bruno Costa](@Psemata)
