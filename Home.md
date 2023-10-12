@@ -1,0 +1,20 @@
+# Home
+## Table des matières
+- [Cahier des charges](Cahier des charges)
+- [Spécifications du projet](Spécifications)
+- [Description du workflow](Workflow)
+- [Points chauds](Points chauds)
+
+## Description
+Dwar est un tactical RPG s'inspirant de la licence des Fire Emblem.
+
+Le titre du jeu est un calembour entre Dwarf et War, en effet, les unités sont des nains séparés en trois unités différentes et se font la guerre pour un territoire proche de leur montagne.
+Le but du jeu est d'anéantir l'armée adverse avec la vôtre.
+
+Il faudra la composer stratégiquement afin de prouver la valeur de vos nains !
+
+## Crédits
+Membres du groupe :
+- Diogo Lopes da Sivla
+- Valentino Izzo
+- Bruno Costa
