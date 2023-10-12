@@ -15,6 +15,6 @@ Il faudra la composer stratégiquement afin de prouver la valeur de vos nains !
 
 ## Crédits
 Membres du groupe :
-- [Diogo Lopes da Sivla](@Ultrasic)
-- [Valentino Izzo](@Tino2350)
-- [Bruno Costa](@Psemata)
+* Bruno Costa, [@Psemata](https://github.com/Psemata).
+* Diogo Lopes Da Silva, [@Ultrasic](https://github.com/Ultrasic).
+* Valentino Izzo, [@Tino3210](https://github.com/Tino3210).
