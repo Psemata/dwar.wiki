@@ -3,7 +3,9 @@
 - [Cahier des charges](https://github.com/Psemata/dwar/wiki/1.-Cahier-des-charges)
 - [Spécifications du projet](https://github.com/Psemata/dwar/wiki/2.-Sp%C3%A9cifications)
 - [Description du workflow](https://github.com/Psemata/dwar/wiki/3.-Description-du-workflow)
-- [Points chauds](Points chauds)
+- [Points chauds](https://github.com/Psemata/dwar/wiki/4.-Points-chauds)
+- [Fonctionnement de l'IA](https://github.com/Psemata/dwar/wiki/5.-Fonctionnement-de-l'IA)
+- [Documentation](https://github.com/Psemata/dwar/wiki/6.-Documentation)
 
 ## Description
 Dwar est un tactical RPG s'inspirant de la licence des Fire Emblem.
